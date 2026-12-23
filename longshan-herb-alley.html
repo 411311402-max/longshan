@@ -1,0 +1,92 @@
+<title>龍山寺到青草巷</title>
+<meta name="claude:search" content="艋舺龍山寺導覽標牌的手機頁面。顯示青草巷的距離與方位羅盤，並介紹艋舺、龍山寺與青草巷的歷史。暖棕與米白的街區導覽風格。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap">
+<style>
+/* 單欄手機導覽牌：屋脊匾頭、方位羅盤、故事時間軸。依需求固定暖棕米白 */
+:root{--paper:#f6efe2;--card:#fffaf0;--brown:#6b4226;--deep:#3f2616;--clay:#a8642f;--line:#d9c5a5;--sage:#6f7a45;
+--serif:"Noto Serif TC","PMingLiU",serif;--sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+body{background:var(--paper);color:var(--deep);font:400 16px/1.85 var(--sans)}
+.band{background:var(--brown);color:var(--paper);text-align:center;margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 22px)}
+.wrap{max-width:460px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.here{font-size:13px;letter-spacing:.2em;margin:0}
+h1{font:900 34px/1.35 var(--serif);letter-spacing:.08em;margin:6px 0 4px}
+.sub{margin:0 0 8px;font-size:14px}
+.roof{display:block;width:100%;max-width:460px;margin:0 auto}
+h2{font:900 22px/1.4 var(--serif);color:var(--brown);margin:36px 0 12px;letter-spacing:.08em}
+.way{background:var(--card);border:2px solid var(--brown);outline:1px solid var(--line);outline-offset:4px;padding:20px;margin-top:28px;text-align:center}
+.way h2{margin:0}
+.addr{margin:0;font-size:14px;color:var(--clay)}
+.compass{width:230px;max-width:100%;margin:10px auto;display:block}
+.facts{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);margin:8px 0 0;padding-top:12px}
+.facts div+div{border-left:1px solid var(--line)}
+.facts dt{font-size:13px;color:var(--clay)}
+.facts dd{margin:0;font:900 25px/1.4 var(--serif)}
+.tip{background:var(--brown);color:var(--paper);padding:12px 14px;margin:16px 0 0;text-align:left;font-size:15px}
+.small{font-size:12.5px;color:var(--brown);margin:10px 0 0}
+ol{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line)}
+li{position:relative;margin-bottom:18px}
+li::before{content:"";position:absolute;left:-24px;top:10px;width:10px;height:10px;background:var(--clay);transform:rotate(45deg)}
+li b{display:block;font:600 17px/1.6 var(--serif);color:var(--clay)}
+p{margin:0 0 12px}
+.leaf{display:block;margin:28px auto 0;width:150px}
+.note{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;font-size:14px}
+footer{text-align:center;font-size:13px;color:var(--brown);padding-block:24px 32px}
+</style>
+
+<header class="band">
+ <div class="wrap">
+  <p class="here">您現在的位置</p>
+  <h1>艋舺龍山寺</h1>
+  <p class="sub">台北市萬華區廣州街211號</p>
+ </div>
+ <svg class="roof" viewBox="0 0 460 70" aria-hidden="true">
+  <path d="M20 8C80 44 150 44 230 44S380 44 440 8C425 45 405 55 385 58H75C55 55 35 45 20 8Z" fill="#a8642f"/>
+  <path d="M20 8C80 44 150 44 230 44S380 44 440 8" fill="none" stroke="#f6efe2" stroke-width="3"/>
+  <circle cx="230" cy="30" r="9" fill="#f6efe2"/>
+  <g stroke="#6b4226" stroke-width="4"><path d="M95 46v12M125 46v12M155 46v12M185 46v12M215 46v12M245 46v12M275 46v12M305 46v12M335 46v12M365 46v12"/></g>
+ </svg>
+</header>
+
+<main class="wrap">
+ <section class="way" aria-labelledby="to">
+  <h2 id="to">下一站：青草巷</h2>
+  <p class="addr">西昌街224巷</p>
+  <svg class="compass" viewBox="0 0 240 240" role="img" aria-label="羅盤：青草巷位於龍山寺的東南東方">
+   <circle cx="120" cy="120" r="100" fill="#f6efe2" stroke="#6b4226" stroke-width="3"/>
+   <circle cx="120" cy="120" r="72" fill="none" stroke="#d9c5a5" stroke-dasharray="3 5"/>
+   <g font-family="serif" font-size="18" font-weight="700" fill="#6b4226" text-anchor="middle"><text x="120" y="44">北</text><text x="205" y="126">東</text><text x="120" y="212">南</text><text x="35" y="126">西</text></g>
+   <g transform="rotate(115 120 120)"><path d="M120 46L134 120H106Z" fill="#a8642f"/><path d="M120 174L130 120H110Z" fill="#d9c5a5"/></g>
+   <circle cx="120" cy="120" r="8" fill="#3f2616"/>
+  </svg>
+  <dl class="facts">
+   <div><dt>方位</dt><dd>東南東</dd></div>
+   <div><dt>直線距離</dt><dd>約60公尺</dd></div>
+  </dl>
+  <p class="tip">面向龍山寺正門時，您正朝北，青草巷在您的<strong>右手邊</strong>。往東走到西昌街，找224巷，步行約1至2分鐘。</p>
+  <p class="small">距離與方位依地圖座標估算，實際路線請以現場指標為準。</p>
+ </section>
+
+ <h2>艋舺的故事</h2>
+ <p>「艋舺」源自原住民語的獨木舟。早年載著貨物的小船聚集在河岸，這裡因此得名，後來成為繁榮的商港，有「一府、二鹿、三艋舺」的稱號。日治時期改稱「萬華」。</p>
+
+ <h2>龍山寺走過的歲月</h2>
+ <ol>
+  <li><b>1738年 建寺</b>泉州晉江、惠安、南安三邑移民，從家鄉安海龍山寺分靈觀世音菩薩來此。</li>
+  <li><b>1884年 清法戰爭</b>居民以龍山寺寺印行文官府，組織義勇軍協助抗敵。</li>
+  <li><b>1919年起 大重建</b>住持福智法師捐出積蓄，地方響應募款，奠定今日的樣貌。</li>
+  <li><b>1945年 空襲</b>正殿中彈全毀，主尊觀音像安然留存，信眾傳為靈驗事蹟。</li>
+  <li><b>2018年 國定古蹟</b>升格為國定古蹟。</li>
+ </ol>
+
+ <svg class="leaf" viewBox="0 0 150 40" aria-hidden="true">
+  <path d="M10 22Q75 12 140 22" fill="none" stroke="#6f7a45" stroke-width="2"/>
+  <g fill="#6f7a45"><path d="M40 18Q30 2 16 5Q22 20 40 18Z"/><path d="M62 17Q64 34 82 36Q80 20 62 17Z"/><path d="M98 17Q102 2 120 3Q116 18 98 17Z"/></g>
+ </svg>
+
+ <h2>青草巷：救命街</h2>
+ <p>從前醫藥不普及，生病的人常到龍山寺求「藥籤」，再到寺旁依籤抓藥。青草攤與藥鋪逐漸聚集，這條小巷因此被稱為「救命街」。</p>
+ <p>如今寺裡已不提供藥籤，巷內仍有傳承數代的老店。走近巷口，先聞到的是新鮮青草的香氣。不妨點一杯青草茶或苦茶，嚐嚐老艋舺的味道。</p>
+ <p class="note">青草也有藥性。孕婦、慢性病患者或正在服藥者，飲用前請先詢問醫師。</p>
+</main>
+<footer class="wrap">艋舺歷史導覽　歡迎慢慢走、細細看</footer>
